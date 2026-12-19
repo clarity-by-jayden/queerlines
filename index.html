@@ -606,6 +606,21 @@ html[data-theme="dark"] .cookieAccept { box-shadow: 5px 5px 0 var(--pink); }
 .joinForm input:focus { border-color: var(--blue); }
 .joinForm .button { width: 100%; }
 .formNote { text-align: center; font-size: 12px; line-height: 1.5; margin: 18px 0 0; font-weight: 700; }
+.joinForm {
+  position: relative;
+  overflow: hidden;
+}
+.joinForm::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 190px;
+  height: 54px;
+  background: var(--white);
+  pointer-events: none;
+  z-index: 2;
+}
 .tallyFrame {
   display: block;
   width: 100%;
